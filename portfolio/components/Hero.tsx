@@ -5,7 +5,7 @@ import { profile } from "@/lib/content";
 export default function Hero() {
   const { t } = useLang();
   return (
-    <section id="top" className="relative flex min-h-screen items-center justify-center overflow-hidden px-6">
+    <section id="top" className="relative flex min-h-screen items-center justify-center overflow-hidden px-6 pb-16 pt-28">
       <div className="grid-bg absolute inset-0" aria-hidden />
       <div className="float absolute left-[12%] top-[28%] h-64 w-64 rounded-full bg-accent/25 blur-[90px]" aria-hidden />
       <div className="float absolute bottom-[18%] right-[10%] h-72 w-72 rounded-full bg-accent2/20 blur-[100px]" style={{ animationDelay: "-3s" }} aria-hidden />
